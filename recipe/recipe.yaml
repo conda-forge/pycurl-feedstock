@@ -46,7 +46,7 @@ tests:
         - pycurl
 
 about:
-  license: LGPL-2.1-or-later OR curl
+  license: LGPL-2.1-only OR curl
   license_file:
     - COPYING-LGPL
     - COPYING-MIT

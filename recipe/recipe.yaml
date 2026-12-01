@@ -15,8 +15,6 @@ source:
   patches:
     - if: win
       then: msvc_warnings.patch
-    - if: "python_impl == 'pypy'"
-      then: pypy-compat.patch
 
 build:
   number: 0
@@ -37,7 +35,7 @@ requirements:
     - if: not win
       then: openssl
     - pip
-    - setuptools
+    - setuptools >=77
   run:
     - python
 

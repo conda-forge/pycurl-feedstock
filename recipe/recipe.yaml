@@ -44,6 +44,10 @@ tests:
       imports:
         - curl
         - pycurl
+  # On a free-threaded build, an extension that does not declare Py_mod_gil
+  # re-enables the GIL on import with a RuntimeWarning; make that fatal.
+  - script:
+      - python -W error::RuntimeWarning -c "import curl, pycurl"
 
 about:
   license: LGPL-2.1-only OR curl

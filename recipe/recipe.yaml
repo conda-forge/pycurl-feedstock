@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: pycurl
-  version: "7.49.0"
-  sha256: d4327da9dea72768f942f831bbaa5a64adca4d7c89f3141da7a833d3c600ab90
+  version: "7.49.1"
+  sha256: 585a18be40347ac9129efa41dec37e7250fb3f204d88be91cee77284e327a899
 
 package:
   name: ${{ name }}
